@@ -9,7 +9,8 @@ Easy Service Host is a library that makes it easy to develop, install, and run y
 
 ## Features
 * Dependency-Free
-* Run and debug as a regular console application from your IDE. Press Ctrl+C to "stop" the service
+* Run the same executable as a regular console application for development and debugging or as a windows service installed on a server
+* Press Ctrl+C to "stop" the service when running in the console
 * Your process can accept any command-line parameters it needs
 * Install multiple instances of the same service with different command-line parameters from a single directory to support multi-tenant or other scenarios.
 * Perform custom installation and uninstallation steps.

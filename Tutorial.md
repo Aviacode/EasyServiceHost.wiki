@@ -86,7 +86,7 @@
 
  Notice the `Tutorial.exe.installed` file was created in the directory where your .exe is.
 
- Go look at your services and see that it is running.
+ Go look at your services and see that it is running, it is set to run as Network Service, and to Automatic (Delayed Start) startup type.
 
 10. Uninstall your service
  ```
@@ -96,5 +96,11 @@
  This will first stop the service and then uninstall it.
 
 11. Install another copy of your service
+ ```
+ Tutorial.exe -install -servicename "othercopy" -servicedisplayname "other copy"
+ ```
 
 12. Uninstall the other copy of your service
+ ```
+ Tutorial.exe -uninstall -servicename "othercopy"
+ ```

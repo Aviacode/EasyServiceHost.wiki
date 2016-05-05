@@ -1,7 +1,11 @@
 Easy Service Host is a library that makes it easy to develop, install, and run your .NET executable as a windows service. It also makes debugging easy by allowing you to run the same executable as a normal command-line program whether attached to your debugger or not.
 
 ## Uses
-* Develop self-hosted OWIN servers, WCF services, message queue listeners, periodic or batch processing servers, or anything else that needs to run continuously on a server.
+* Self-hosted OWIN servers
+* WCF services
+* Message queue message handlers
+* Periodic or batch processing servers
+* Anything else that needs to run continuously on a server.
 
 ## Features
 * Dependency-Free
